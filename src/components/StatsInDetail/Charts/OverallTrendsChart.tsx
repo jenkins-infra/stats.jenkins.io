@@ -61,7 +61,7 @@ const Chart: React.FC<ChartProps> = ({
         const seriesColors: Record<string, string> = {
             plugins: '#007FFF',
             jobs: '#32CD32',
-            jenkins: '#800080',
+            jenkins: systemTheme === 'dark' ? '#C084FC' : '#800080',
             nodes: '#FF4500',
         }
 
