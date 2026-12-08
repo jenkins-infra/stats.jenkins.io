@@ -142,7 +142,7 @@ const Chart: React.FC<ChartProps> = ({
                     axisLabel: {
                         fontSize: 12,
                         showMinLabel: false,
-                        align: 'middle',
+                        align: 'right',
                         color: secondChart ? seriesColors[selectedChart] : systemTheme === 'dark' ? '#f0f0f0' : '',
                     },
                     splitLine: { lineStyle: { type: 'dashed' } },
